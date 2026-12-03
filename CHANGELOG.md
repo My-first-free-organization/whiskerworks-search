@@ -1,4 +1,4 @@
 # Changelog
 
-## Sprint 159
-- search: maintenance and dependency updates (2026-12-03 13:18)
+## Sprint 160
+- search: maintenance and dependency updates (2026-12-03 17:21)
